@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This research investigates rainfall variability, meteorological drought characteristics, and latent precipitation regimes across Tanzania using CHIRPS version 3 precipitation data, Standardized Precipitation Index (SPI), and Gaussian Hidden Markov Models (HMM).
+This research investigates rainfall variability, meteorological drought characteristics, and latent precipitation regimes across Tanzania using CHIRPS precipitation data, Standardized Precipitation Index (SPI), and Gaussian Hidden Markov Models (HMM).
 
 The study examines monthly precipitation observations from 31 administrative regions of Tanzania over 45 years, from January 1981 to December 2025.
 
