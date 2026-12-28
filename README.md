@@ -94,22 +94,9 @@ The model is retained as the preferred candidate among those evaluated, not as a
 ## Repository Structure
 
 ```text
-Tanzania_Rainfall_SPI_HMM/
-|
-|-- README.md
-|-- notebooks/
-|   |-- Tanzania_Rainfall_SPI_HMM_Reviewed_Notebook_v2.ipynb
-|
-|-- data/
-|-- models/
-|-- results/
-|-- figures/
-|-- docs/
-```
-
-The notebook contains the research workflow, statistical analysis, model evaluation, visualizations, results, and interpretations.
-
-Additional datasets, model artifacts, and research figures may be added to the corresponding directories as they are finalized.
+Tanzania_Rainfall_SPI_Hidden-Markov-Model/
+├── README.md
+└── Tanzania_Rainfall_SPI_Hidden Markov Model_Notebook.ipynb
 
 ## Reproducibility
 
