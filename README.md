@@ -1,4 +1,4 @@
-# Tanzania Rainfall Regimes and Meteorological Drought Analysis Using CHIRPS v3 and Hidden Markov Models
+# Tanzania Rainfall Regimes and Meteorological Drought Analysis Using CHIRPS  and Hidden Markov Models
 
 ## Project Overview
 
